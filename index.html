@@ -420,7 +420,7 @@
     </div>
     <button class="btn-login" onclick="doLogin()"><i class='bx bx-log-in'></i>เข้าสู่ระบบ</button>
     <div class="login-err" id="login-err"><i class='bx bx-error-circle'></i><span id="login-err-msg">ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</span></div>
-    <div class="login-footer">v2.0 GitHub Edition · ระบบเบิกจ่ายวัสดุ</div>
+    <div class="login-footer">กลุ่มงานอาคารสถานที่ สลป.กทม. · ระบบเบิกจ่ายวัสดุ</div>
   </div>
 </div>
 
@@ -817,7 +817,7 @@ const CONFIG_KEY = 'supply_api_url';
 // และใส่ค่า default ไปเลย
 function getApiUrl() {
   return localStorage.getItem(CONFIG_KEY) 
-    || 'https://script.google.com/macros/s/AKfycbxHy8GomlijLY8x4Ahhbc8hvUjw4mFxJSUC8tPUz6ZGldCB2FJWq3ZTU96UBztePA-Y/exec';
+    || 'https://script.google.com/macros/s/AKfycbzDVY2w5Pigk21OIXs4lDKEZygw5j8JMBpFRKfu8Yghl2rMln0yVN0FZbYVRGaCVsp2nA/exec';
 }
 
 function saveApiUrl() {
